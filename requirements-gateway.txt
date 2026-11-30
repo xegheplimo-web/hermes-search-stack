@@ -4,6 +4,6 @@
 #   uv pip install --python .venv/Scripts/python.exe -r requirements-gateway.txt
 fastapi==0.142.2
 uvicorn[standard]==0.54.0
-httpx==0.28.1
+httpx==0.29.0
 defusedxml==0.7.1
 mcp==2.3.0
